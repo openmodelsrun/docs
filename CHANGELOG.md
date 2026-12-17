@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Updated Next.js and eslint-config-next to 16.5.2. Refreshed compatible cross-spawn, DOMPurify and semver dependencies without changing React or Nextra.
+
 ## [0.10.0] - 2026-10-24
 
 - Updated Next.js and its ESLint config to 16.4.3, React/React DOM to 19.3.1, and compatible type definitions and lint fixes. Nextra remains on 4.6.1; no major compiler or lint migration is included.

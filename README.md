@@ -4,9 +4,9 @@ Documentation site for [OpenModels](https://github.com/openmodelsrun/openmodels)
 
 **Version:** 0.10.0
 
-Runtime stack: Next.js 16.4.3, React 19.3.1, Nextra 4.6.1. TypeScript remains on the compatible 5.9 line; major framework and tooling migrations are not part of this maintenance release.
+Runtime stack: Next.js 16.5.2, React 19.3.1, Nextra 4.6.1. TypeScript remains on the compatible 5.9 line; major framework and tooling migrations are not part of this maintenance release.
 
-Security review: compatible dependency fixes remove the high/critical findings present before this refresh. Eight low-severity audit entries remain in Nextra's KaTeX dependency chain (one underlying advisory, GHSA-238p-pmpm-9mq7). Do not force the audit's proposed Nextra downgrade or override KaTeX across its supported range without a separate compatibility check. Docs are exported from repository-controlled content and served statically by Nginx.
+Security review: the December 2026 refresh resolved the high and critical audit findings. Run `npm audit` for current findings in the minimatch and KaTeX dependency chains. Do not force a Nextra downgrade or override supported dependency ranges without a separate compatibility check. Docs are exported from repository-controlled content and served statically by Nginx.
 
 ## Prerequisites
 
